@@ -1,3 +1,7 @@
+# Large external project files
+Dataset/data.csv
+Excel/POD_Analysis_Review.xlsx
+
 # Excel temporary and backup files
 ~$*.xlsx
 ~$*.xls
