@@ -1,0 +1,12 @@
+# Excel temporary and backup files
+~$*.xlsx
+~$*.xls
+*.xlk
+
+# Temporary files
+*.tmp
+*.temp
+
+# Operating system files
+Thumbs.db
+.DS_Store
